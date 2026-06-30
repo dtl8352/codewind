@@ -44,7 +44,7 @@
     "dockerode": "^3.2.0",
     "fs-extra": "^9.0.0",
     "i18next": "^15.0.9",
-    "i18next-fs-backend": "^1.0.6",
+    "i18next-fs-backend": "^2.6.6",
     "kubernetes-client": "^8.3.7",
     "log4js": "^6.1.0",
     "moment-timezone": "^0.5.17",
