@@ -38,7 +38,7 @@
     "node-dir": "^0.1.17",
     "pem": "^1.14.1",
     "promise.any": "^2.0.0",
-    "query-string": "^6.5.0",
+    "query-string": "^9.5.1",
     "replace-in-file": "^3.4.0",
     "rimraf": "^3.0.2",
     "sanitizer": "^0.1.3",
